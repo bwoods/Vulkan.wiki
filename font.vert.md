@@ -1,3 +1,4 @@
+```glsl
 // MIT License
 //
 // Copyright (c) 2017 Dávid Kocsis
@@ -84,3 +85,4 @@ void main()
     out_sharpness = in_sharpness;
     out_cell_coord = cell_coord[gl_VertexIndex];
 }
+```
