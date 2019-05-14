@@ -1,4 +1,4 @@
-> All instances of **I** in the text below refer to Dávid Kocsis who wrote the original [howitworks.md](https://github.com/kocsis1david/font-demo/blob/master/howitworks.md).
+> All instances of *I* in the text below refer to Dávid Kocsis who wrote the original [howitworks.md](https://github.com/kocsis1david/font-demo/blob/master/howitworks.md).
 
 # Signed Distance Estimation
 
@@ -379,3 +379,24 @@ void main()
 
 There are also many things to do when preprocessing the glyph. This demo uses FreeType to read and decompose the `.ttf` files. Sometimes you need to subdivide a bezier in the glyph to remove an artifact. If a font contains overlapping shapes, these shapes have to be merged, furtunately Times New Roman doesn't have this. The preprocessing stage of this demo could be improved to display any strange TrueType font.
 
+## MIT License
+
+> Copyright (c) 2017 [Dávid Kocsis](https://github.com/kocsis1david/font-demo/blob/master/howitworks.md)
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
